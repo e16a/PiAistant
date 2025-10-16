@@ -1,0 +1,19 @@
+# Python virtual environment
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Log files
+*.log
+
+# Temporary runtime folders
+temp_audio/
+generated_prompts/
+
+# Configuration files with secrets
+config/
+
+# Large model files
+models/
